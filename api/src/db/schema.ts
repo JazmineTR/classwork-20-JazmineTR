@@ -6,3 +6,4 @@ export const posts = sqliteTable("posts", {
     date: integer("date", {mode: "timestamp"} ),
 });
 
+//export const updatePostSchema = createPostSchema.partial();
